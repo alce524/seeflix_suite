@@ -1,0 +1,48 @@
+.about-page {
+  min-height: calc(100vh - 130px);
+  background: #0a0e27;
+  color: #fff;
+}
+
+.about-content {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2.5rem 1rem 3rem;
+}
+
+.about-hero h1 {
+  margin: 0 0 1rem 0;
+  font-size: 2.2rem;
+}
+
+@media (max-width: 768px) {
+  .about-content {
+    padding: 1.8rem 0.8rem 2rem;
+  }
+
+  .about-hero h1 {
+    font-size: 1.7rem;
+  }
+
+  .about-hero p,
+  .about-mission p {
+    font-size: 0.95rem;
+  }
+}
+
+.about-hero p,
+.about-mission p {
+  color: #d1d7f2;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.about-mission {
+  margin-top: 2rem;
+}
+
+.about-mission h2 {
+  margin-bottom: 0.75rem;
+  font-size: 1.7rem;
+  color: #67b6ff;
+}
